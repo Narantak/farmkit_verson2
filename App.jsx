@@ -7,6 +7,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom"; // Im
 import Login from "./components/Login";
 import Signup from "./components/Signup";
 
+
 // Main App component
 const App = () => {
   return (
@@ -25,6 +26,8 @@ const App = () => {
           <Route path="/profile" element={<Profile />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
+          
+
         </Routes>
       </div>
     </Router>
